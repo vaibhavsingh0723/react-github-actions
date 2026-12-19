@@ -2,8 +2,8 @@ name: "First workflow" #workflow name
 on:
   push:     #events
   pull_request:
-    # branches: // to run workflow in any branch only pull request
-    #   - main
+    branches: #// to run workflow in any branch only pull request
+      - main
 jobs:
   first-job:
     runs-on: ubuntu-latest
