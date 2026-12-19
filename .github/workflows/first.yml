@@ -10,9 +10,12 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@v4
-        with:
+      
+      - name: setup node js in platform
+        uses: actions/setup-node@v4
+        with: 
           node-version: 24
-          cache: npm
+          cache:npm
 
       - name: install dependency
         run: npm ci
