@@ -1,5 +1,9 @@
 name: "First workflow" #workflow name
-on: push     #events
+on:
+  push:     #events
+  pull_request:
+    # branches: // to run workflow in any branch only pull request
+    #   - main
 jobs:
   first-job:
     runs-on: ubuntu-latest
@@ -9,7 +13,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          
+
       - name: install dependency
         run: npm ci
 
